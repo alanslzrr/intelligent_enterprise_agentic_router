@@ -1224,8 +1224,8 @@ intelligent_enterprise_agentic_router/
 ├── .env                             # Configuración (no versionado)
 ├── README.md                        # Este informe académico
 ├── data/                            # Archivos de comunicaciones a procesar
-│   ├── prueba.txt
-│   └── workflowexample.txt
+│   ├── Margaret-Wangari-Waithaka-CV.pdf
+│   └── sample_job_application.txt
 ├── static/                          # Frontend web
 │   ├── index.html                   # Interfaz principal
 │   ├── script_v2.js                 # Lógica del cliente
