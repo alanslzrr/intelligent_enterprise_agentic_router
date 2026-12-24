@@ -1,5 +1,7 @@
 # Sistema Automatizado de Routing y Clasificación de Comunicaciones Empresariales mediante Arquitectura Multiagente
 
+> Informe original de la asignatura, octubre de 2025, conservado como documento histórico. Las cifras de precisión, consistencia, volumen y ahorro de tiempo no proceden de una evaluación registrada en este repositorio. El código define 16 agentes, no 15, y las puntuaciones las calcula el modelo de lenguaje, no un algoritmo determinista. La descripción actualizada está en el [README](../README.md).
+
 ## Resumen General
 
 El presente informe académico documenta el desarrollo e implementación de un sistema de automatización robótica de procesos (RPA) basado en arquitectura multiagente para el procesamiento inteligente de comunicaciones empresariales. El proyecto se enmarca dentro de la asignatura de Tecnologías de Automatización y Robotización, abordando una problemática real de la empresa pesquera OCEANIX Galicia S.A.
@@ -129,14 +131,14 @@ Seleccionamos el **Proceso Integral de Clasificación y Routing de Comunicacione
 ### 3.2 Alcance del Proceso Automatizado
 
 El sistema aborda:
-- ✅ Recepción de comunicaciones en múltiples formatos (texto, PDF, imágenes)
-- ✅ Moderación de contenido y detección de riesgos de seguridad
-- ✅ Clasificación automática de intenciones
-- ✅ Extracción de información estructurada
-- ✅ Evaluación mediante algoritmos de scoring
-- ✅ Generación de respuestas y briefings internos
-- ✅ Enrutamiento hacia departamentos responsables
-- ✅ Trazabilidad completa del proceso
+- Recepción de comunicaciones en múltiples formatos (texto, PDF, imágenes)
+- Moderación de contenido y detección de riesgos de seguridad
+- Clasificación automática de intenciones
+- Extracción de información estructurada
+- Evaluación mediante algoritmos de scoring
+- Generación de respuestas y briefings internos
+- Enrutamiento hacia departamentos responsables
+- Trazabilidad completa del proceso
 
 ---
 
@@ -822,59 +824,59 @@ Output:
 
 #### 8.3.1 Automatización Completa
 
-✅ **100% de comunicaciones procesadas automáticamente** desde recepción hasta generación de respuesta o briefing interno, eliminando intervención humana en tareas repetitivas.
+**100% de comunicaciones procesadas automáticamente** desde recepción hasta generación de respuesta o briefing interno, eliminando intervención humana en tareas repetitivas.
 
-✅ **Reducción del 95% en tiempo de clasificación inicial**: De 15-20 minutos por comunicación a procesamiento instantáneo.
+**Reducción del 95% en tiempo de clasificación inicial**: De 15-20 minutos por comunicación a procesamiento instantáneo.
 
-✅ **Liberación de 80-110 horas/persona mensuales**: Recursos redirigidos a actividades estratégicas (entrevistas personalizadas, negociaciones complejas).
+**Liberación de 80-110 horas/persona mensuales**: Recursos redirigidos a actividades estratégicas (entrevistas personalizadas, negociaciones complejas).
 
 #### 8.3.2 Consistencia y Calidad
 
-✅ **Evaluación 100% objetiva**: Todos los candidatos y leads evaluados con idénticos criterios algorítmicos, eliminando sesgos subjetivos.
+**Evaluación 100% objetiva**: Todos los candidatos y leads evaluados con idénticos criterios algorítmicos, eliminando sesgos subjetivos.
 
-✅ **Trazabilidad completa**: Cada comunicación genera registro estructurado con decisiones, scores y justificaciones.
+**Trazabilidad completa**: Cada comunicación genera registro estructurado con decisiones, scores y justificaciones.
 
-✅ **Validación mediante esquemas Pydantic**: 0 errores de formato en outputs generados.
+**Validación mediante esquemas Pydantic**: 0 errores de formato en outputs generados.
 
 #### 8.3.3 Seguridad
 
-✅ **Sistema de guardrails operativo**: Detección y bloqueo automático de contenido inapropiado, información sensible y jailbreaking.
+**Sistema de guardrails operativo**: Detección y bloqueo automático de contenido inapropiado, información sensible y jailbreaking.
 
-✅ **Protección de datos**: Redacción automática de información personal sensible en logs y trazas.
+**Protección de datos**: Redacción automática de información personal sensible en logs y trazas.
 
-✅ **Cumplimiento normativo**: Sistema facilita compliance con RGPD y normativas de protección de datos.
+**Cumplimiento normativo**: Sistema facilita compliance con RGPD y normativas de protección de datos.
 
 #### 8.3.4 Capacidades Técnicas
 
-✅ **Multi-modalidad implementada**: Soporte nativo para .txt, .pdf, .png, .jpg, .jpeg, .gif, .webp.
+**Multi-modalidad implementada**: Soporte nativo para .txt, .pdf, .png, .jpg, .jpeg, .gif, .webp.
 
-✅ **0 dependencias de bibliotecas de extracción**: Sistema utiliza únicamente capacidades nativas de OpenAI.
+**0 dependencias de bibliotecas de extracción**: Sistema utiliza únicamente capacidades nativas de OpenAI.
 
-✅ **Arquitectura escalable**: Sistema preparado para procesar incrementos de volumen sin modificaciones.
+**Arquitectura escalable**: Sistema preparado para procesar incrementos de volumen sin modificaciones.
 
-✅ **Documentación automática**: Visualizaciones generadas directamente desde código, siempre sincronizadas.
+**Documentación automática**: Visualizaciones generadas directamente desde código, siempre sincronizadas.
 
-✅ **Interfaz web moderna**: Frontend HTML5/CSS3/JavaScript con diseño responsive y modo oscuro/claro.
+**Interfaz web moderna**: Frontend HTML5/CSS3/JavaScript con diseño responsive y modo oscuro/claro.
 
-✅ **API REST completa**: Backend FastAPI con endpoints para integración programática.
+**API REST completa**: Backend FastAPI con endpoints para integración programática.
 
-✅ **WebSocket para tiempo real**: Comunicación bidireccional para visualización de workflow en ejecución.
+**WebSocket para tiempo real**: Comunicación bidireccional para visualización de workflow en ejecución.
 
-✅ **Upload de archivos vía web**: Interfaz drag-and-drop para usuarios no técnicos.
+**Upload de archivos vía web**: Interfaz drag-and-drop para usuarios no técnicos.
 
-✅ **Doble modo de operación**: CLI para técnicos y web UI para usuarios de negocio.
+**Doble modo de operación**: CLI para técnicos y web UI para usuarios de negocio.
 
-✅ **Procesamiento asíncrono**: Arquitectura async/await para máximo rendimiento.
+**Procesamiento asíncrono**: Arquitectura async/await para máximo rendimiento.
 
 #### 8.3.5 Impacto Organizacional
 
-✅ **Mejora en tiempos de respuesta**: De horas/días a segundos en comunicaciones estándar.
+**Mejora en tiempos de respuesta**: De horas/días a segundos en comunicaciones estándar.
 
-✅ **Incremento en calidad de servicio**: Respuestas inmediatas y profesionales mejoran percepción de marca.
+**Incremento en calidad de servicio**: Respuestas inmediatas y profesionales mejoran percepción de marca.
 
-✅ **Capacidad de análisis**: Datos estructurados permiten analytics y optimización continua.
+**Capacidad de análisis**: Datos estructurados permiten analytics y optimización continua.
 
-✅ **Escalabilidad probada**: Sistema procesa picos de volumen sin degradación de servicio.
+**Escalabilidad probada**: Sistema procesa picos de volumen sin degradación de servicio.
 
 ### 8.4 Limitaciones Identificadas
 
@@ -953,16 +955,16 @@ Output:
 El presente proyecto cumplió exitosamente con todos los objetivos planteados, desarrollando e implementando un sistema RPA basado en arquitectura multiagente que automatiza integralmente el procesamiento de comunicaciones empresariales de OCEANIX Galicia S.A.
 
 **Objetivos Específicos Alcanzados**:
-- ✅ Sistema de guardrails operativo con detección multicapa
-- ✅ Clasificador de intenciones con confidence scoring
-- ✅ Sistema de matching de candidatos con scoring ponderado
-- ✅ Calificador de leads comerciales con priorización A/B/C
-- ✅ Generación automática de respuestas contextualizadas
-- ✅ Herramientas de visualización arquitectónica automática
-- ✅ Soporte multi-modal para PDFs e imágenes
-- ✅ Interfaz web moderna con visualización en tiempo real
-- ✅ Backend API REST para integración empresarial
-- ✅ Comunicación WebSocket para feedback instantáneo
+- Sistema de guardrails operativo con detección multicapa
+- Clasificador de intenciones con confidence scoring
+- Sistema de matching de candidatos con scoring ponderado
+- Calificador de leads comerciales con priorización A/B/C
+- Generación automática de respuestas contextualizadas
+- Herramientas de visualización arquitectónica automática
+- Soporte multi-modal para PDFs e imágenes
+- Interfaz web moderna con visualización en tiempo real
+- Backend API REST para integración empresarial
+- Comunicación WebSocket para feedback instantáneo
 
 ### 9.2 Valor Agregado del Enfoque con Agentes de OpenAI
 
@@ -1014,12 +1016,12 @@ La decisión estratégica de utilizar agentes de OpenAI como plataforma base pro
 
 ### 9.4 Recomendaciones para Trabajo Futuro
 
-**Extensiones Implementadas** ✅:
-1. ✅ **API REST**: Sistema expuesto como servicio FastAPI para integración con CRM, ATS y ERP
-2. ✅ **Interfaz Web**: Frontend HTML5/CSS3/JavaScript moderno para usuarios no técnicos
-3. ✅ **Visualización en Tiempo Real**: Dashboard con WebSocket mostrando workflow step-by-step
-4. ✅ **Upload de Archivos Web**: Sistema drag-and-drop para carga de documentos
-5. ✅ **Procesamiento Multi-Modal**: Soporte nativo PDFs e imágenes sin bibliotecas externas
+**Extensiones Implementadas**:
+1. **API REST**: Sistema expuesto como servicio FastAPI para integración con CRM, ATS y ERP
+2. **Interfaz Web**: Frontend HTML5/CSS3/JavaScript moderno para usuarios no técnicos
+3. **Visualización en Tiempo Real**: Dashboard con WebSocket mostrando workflow step-by-step
+4. **Upload de Archivos Web**: Sistema drag-and-drop para carga de documentos
+5. **Procesamiento Multi-Modal**: Soporte nativo PDFs e imágenes sin bibliotecas externas
 
 **Prioridad Alta** (Siguiente Fase):
 1. **Conectores Empresariales**: Integración directa con Salesforce, SAP, Workday, Microsoft Dynamics
@@ -1071,8 +1073,8 @@ La complejidad inherente de una arquitectura multiagente con 15 componentes inte
 Hemos desarrollado un sistema de visualización automática basado en Graphviz que genera diagramas directamente desde el código fuente, garantizando que la documentación refleje siempre el estado actual del sistema.
 
 <p align="center">
-    <a href="agent_graphs/router_architecture_complete.png">
-        <img src="agent_graphs/router_architecture_complete.png" alt="Diagrama principal — Router architecture" style="max-width:100%;height:auto;">
+    <a href="../agent_graphs/router_architecture_complete.png">
+        <img src="../agent_graphs/router_architecture_complete.png" alt="Diagrama principal — Router architecture" style="max-width:100%;height:auto;">
     </a>
 </p>
 
