@@ -29,7 +29,7 @@ flowchart TD
 ```
 
 - **Guardrails.** One prompt flags harmful content and jailbreak attempts and redacts phone numbers, addresses and national identifiers. Only this agent receives the original file; the others work with the text it returns.
-- **Job applications.** The profile is scored from 0 to 100 against 12 vacancies defined in `router.py`. Candidates below 70 receive a draft rejection.
+- **Job applications.** The profile is scored from 0 to 100 against 12 vacancies defined in `router.py`. The prompt instructs the matcher to discard vacancies below 70; a candidate without a match receives a draft rejection.
 - **Sales enquiries.** The lead receives a score and a priority from A to C.
 - **Calls.** The agents run in sequence, with two model calls for a blocked message and up to seven for a job application. The web interface shows each step through a WebSocket.
 
@@ -62,7 +62,7 @@ The web interface accepts typed text, `.txt` and `.pdf`; images work only from t
 ## Limitations
 
 - Classification quality has not been measured: there is no labelled test set. There are no automated tests.
-- The language model assigns the scores from a rubric in the prompt. The code does not check them, and they can vary between runs.
+- The language model assigns the scores from a rubric in the prompt. The code checks neither the scores nor the threshold of 70, and the scores can vary between runs.
 - E-mails are drafted but not sent. The acknowledgement for events and other messages is written without the content of the message.
 - The web server has no authentication and does not validate upload names or file paths. It must run only on the local machine; `python app.py` listens on all network interfaces.
 - Message content is sent to OpenAI, also in the traces of the SDK unless `OPENAI_AGENTS_DISABLE_TRACING=1` is set.
