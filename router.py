@@ -1639,20 +1639,20 @@ async def run_workflow_async(workflow: WorkflowInput, hooks: Optional[RunHooks[R
 
 def main():
     """CLI entry point with interactive file selection - supports .txt, .pdf, and image files."""
-    script_dir = Path(__file__).parent
+    data_dir = Path(__file__).parent / "data"
     
-    # Listar archivos soportados en el directorio actual
+    # Listar archivos soportados en el directorio data/
     supported_extensions = ["*.txt", "*.pdf", "*.png", "*.jpg", "*.jpeg", "*.gif", "*.webp"]
     all_files = []
     for pattern in supported_extensions:
-        all_files.extend(script_dir.glob(pattern))
+        all_files.extend(data_dir.glob(pattern))
     
     # Ordenar archivos por nombre
     all_files = sorted(all_files)
     
     if not all_files:
         print(json.dumps({
-            "error": "No se encontraron archivos soportados (.txt, .pdf, .png, .jpg, .jpeg, .gif, .webp) en el directorio actual."
+            "error": "No se encontraron archivos soportados (.txt, .pdf, .png, .jpg, .jpeg, .gif, .webp) en el directorio data/."
         }, indent=2))
         sys.exit(1)
     
