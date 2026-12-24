@@ -57,7 +57,7 @@ uvicorn app:app --host 127.0.0.1 --port 8000   # web interface at http://127.0.0
 python router.py                               # command line, lists the files in data/
 ```
 
-The web interface accepts typed text, `.txt` and `.pdf`; images work only from the command line. The files in `data/` are fictitious samples. Most prompts and drafts are in Spanish.
+The web interface accepts typed text, `.txt` and `.pdf`; images work only from the command line. The files in `data/` are fictitious samples. Drafts are written in Spanish; the prompts mix Spanish and English.
 
 ## Limitations
 
