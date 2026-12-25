@@ -1,6 +1,10 @@
 # Intelligent Enterprise Agentic Router
 
-Multi-agent prototype that classifies incoming company messages: job applications, sales enquiries, event invitations and others. Each text, PDF or image is screened, converted into structured data and returned as JSON with the responsible department and a draft e-mail. The project defines 16 agents with the OpenAI Agents SDK, validates their outputs with Pydantic and controls the order of the calls in Python. It was built for a coursework case study about a fishing company, OCEANIX Galicia S.A.
+**Every message reaches the right department, with a draft reply.**
+
+This project comes from the need to sort the messages that a company receives through one channel without a person reading and forwarding each of them. Its main value is to deliver work that is ready for review: the responsible department, the key data of the message and a first version of the answer.
+
+The system is a multi-agent prototype that classifies incoming messages: job applications, sales enquiries, event invitations and others. Each text, PDF or image is screened, converted into structured data and returned as JSON with the responsible department and a draft e-mail. The project defines 16 agents with the OpenAI Agents SDK, validates their outputs with Pydantic and controls the order of the calls in Python. It was built for a coursework case study about a fishing company, OCEANIX Galicia S.A.
 
 **Technologies:** Python, OpenAI Agents SDK, Pydantic, FastAPI, WebSocket, JavaScript.
 
